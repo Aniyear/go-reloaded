@@ -14,9 +14,14 @@ func main() {
 	inputFile := os.Args[1]
 	outputFile := os.Args[2]
 
+	if outputFile == "main.go" {
+		fmt.Println("Choose another file!")
+		return
+	}
+
 	content, err := os.ReadFile(inputFile)
 	if err != nil {
-		fmt.Println("Ошибка при чтении файла:", err)
+		fmt.Println("Error when reading a file:", err)
 		return
 	}
 	text := string(content)
@@ -25,7 +30,7 @@ func main() {
 
 	err = os.WriteFile(outputFile, []byte(processedText), 0o644)
 	if err != nil {
-		fmt.Println("Ошибка при записи файла:", err)
+		fmt.Println("Error when writing a file.", err)
 		return
 	}
 
