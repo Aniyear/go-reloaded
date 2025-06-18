@@ -4,6 +4,7 @@ import (
 	"fmt"
 	processor "go-reloaded/processor"
 	"os"
+	"path/filepath"
 )
 
 func main() {
@@ -14,10 +15,11 @@ func main() {
 	inputFile := os.Args[1]
 	outputFile := os.Args[2]
 
-	if outputFile == "main.go" {
-		fmt.Println("Choose another file!")
+	isFileTxt := filepath.Ext(outputFile)
+	if isFileTxt != ".txt" {
+		fmt.Println("Error, choose another file name!")
 		return
-	}
+	} 
 
 	content, err := os.ReadFile(inputFile)
 	if err != nil {
