@@ -113,7 +113,7 @@ Abc (l o w)
 HELLO World
 HELLO World
 
-DONE
+done
 done
 
 DONE
@@ -275,10 +275,10 @@ word (up, 101
 (aaaa)
 (aaaa)
 
-Hello world
+hello world
 hello world
 
-HELLO world
+hello world
 hello world
 
 "2
@@ -303,10 +303,10 @@ a and b
 
 ONE
 
-ONE, TWO, THREE...
+one, two, three...
 ONE, TWO, THREE...
 
-one, two, THREE...
+ONE, TWO, THREE...
 one, two, three...
 
 An 'Alem' and AN ALEM
@@ -331,7 +331,7 @@ a hat
 
 
 an university an university an hour an hour a heir a heir an house an house
-a a a A
+a a a a
 
 it 's my choice "a" '
 
